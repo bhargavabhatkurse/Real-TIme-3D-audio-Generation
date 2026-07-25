@@ -4,7 +4,7 @@ This project integrates head pose estimation, audio spatialization, and video st
 
 ---
 
-## ✅ Requirements
+## Requirements
 
 Before running the application, ensure the following servers/services are **running and reachable**:
 
@@ -25,7 +25,7 @@ Before running the application, ensure the following servers/services are **runn
 
 ---
 
-## ⚠️ Limitations
+## Limitations
 
 ### 1️⃣ Head Pose Estimation
 - Accuracy is limited by **low camera sensitivity**.
@@ -46,7 +46,7 @@ Before running the application, ensure the following servers/services are **runn
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 - Personalized HRTF capture per user.
 - High-resolution HRIR datasets with full spatial coverage.
 - Multi-view or depth camera-based head tracking.
@@ -54,12 +54,12 @@ Before running the application, ensure the following servers/services are **runn
 
 ---
 
-## 📢 Dataset Usage Disclaimer
+## Dataset Usage Disclaimer
 This project uses **publicly available datasets** for research and development purposes.  
 **We do not own or claim ownership** over any of the datasets used.  
 All rights belong to their respective creators.
 
 ---
 
-## 📄 License (MIT)
+## License (MIT)
 
